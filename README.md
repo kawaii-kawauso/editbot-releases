@@ -4,7 +4,7 @@ AutoEditBot のインストーラーと本体を配布するためのリポジ�
 
 ## インストール
 
-1. [Releases](https://github.com/tanajin0609/editbot-releases/releases/latest) から `AutoEditBotSetup.exe` をダウンロードして実行します。
+1. [Releases](https://github.com/kawaii-kawauso/editbot-releases/releases/latest) から `AutoEditBotSetup.exe` をダウンロードして実行します。
 2. インストーラーが、同じ Release に置いてある本体（`AutoEditBot-v<版>.zip`）をダウンロードして展開します。インストール中はネットにつながっている必要があります。
 
 - 対応: Windows 11（64 ビット）
